@@ -1,0 +1,9 @@
+INSERT INTO favorites (id, sol, camera, img_src, earth_date, rover)
+VALUES (
+  {{ Table1.selectedRow.id }},
+  {{ Table1.selectedRow.sol }},
+  {{ JSON.stringify(Table1.selectedRow.camera) }},
+  {{ Table1.selectedRow.img_src }},
+  {{ Table1.selectedRow.earth_date }},
+  {{ JSON.stringify(Table1.selectedRow.rover) }}
+);
